@@ -22,7 +22,7 @@ body {
   background-color:rgb(192, 249, 192);
   margin: 0px auto;
   border-radius: 50%;
-  transition: all 0.5s linear;
+  transition: all 1s linear;
   transition-delay:0.1s ;
 }
 
