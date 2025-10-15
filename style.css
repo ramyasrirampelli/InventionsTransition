@@ -1,0 +1,115 @@
+body {
+  padding: 0px;
+  display:flex;
+  justify-content: center;
+  background-color: rgb(148, 147, 147);
+}
+
+.container {
+  width: 90%;
+  height: 550px;
+  margin-top:10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.child {
+  width: 250px;
+  height: 250px;
+  border:2.5px solid rgb(177, 176, 176);
+  background-color:rgb(192, 249, 192);
+  margin: 0px auto;
+  border-radius: 50%;
+  transition: all 0.5s linear;
+  transition-delay:0.1s ;
+}
+
+.child img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+}
+
+.child h2,
+p {
+  opacity: 0;
+  text-align: center;
+}
+
+.child h2{
+    font-size:28px;
+      color: rgb(247, 3, 3);
+}
+
+.child p {
+  font-size: 18px;
+  color:rgb(154, 3, 154);
+}
+b{
+      color:rgb(249, 103, 50);
+      font-size: 20px;
+}
+
+.child-1:hover > img {
+  display: none;
+}
+.child-1:hover .content-1 {
+  opacity: 1;
+}
+.child-2:hover > img {
+  display: none;
+}
+.child-2:hover .content-2 {
+  opacity: 1;
+}
+.child-3:hover > img {
+  display: none;
+}
+.child-3:hover .content-3 {
+  opacity: 1;
+}
+.child-4:hover > img {
+  display: none;
+}
+.child-4:hover .content-4 {
+  opacity: 1;
+}
+.child-5:hover > img {
+  display: none;
+}
+.child-5:hover .content-5 {
+  opacity: 1;
+}
+.child-6:hover > img {
+  display: none;
+}
+.child-6:hover .content-6 {
+  opacity: 1;
+}
+.child-7:hover > img {
+  display: none;
+}
+.child-7:hover .content-7 {
+  opacity: 1;
+}
+.child-8:hover > img {
+  display: none;
+}
+.child-8:hover .content-8 {
+  opacity: 1;
+}
+
+.child:hover {
+  width: 260px;
+  height: 260px;
+  border-radius: 50px;
+  border-width: 3px;
+  border-top-color: lightpink;
+  border-bottom-color: lightpink;
+  border-left-color: rgb(203, 177, 181);
+  border-right-color: rgb(203, 177, 181);
+}
+
